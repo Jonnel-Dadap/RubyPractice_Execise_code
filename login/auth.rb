@@ -7,8 +7,10 @@ class Auth
 
     print "Password: "
     password = gets.chomp
-
-    if user.email == email && user.authenticate?(password)
+    
+ if email.empty? || password.empty?
+  puts "\nNeed fill all fields"
+    elsif user.email == email && user.authenticate?(password)
       puts"\nLogin succesful! Welcome, #{user.username}."
     else
       puts"\nInvalid email or password."
