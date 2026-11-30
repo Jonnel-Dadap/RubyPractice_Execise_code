@@ -16,9 +16,9 @@ class Car
     end
 end
 
-student1 = Student.new("Jonnel", 21)
+student1 = Student.new("Juan", 21)
 student1.introduction
-student2 = Student.new("Dadap", 5)
+student2 = Student.new("lazy", 5)
 student2.introduction
 Car1 = Car.new
 
