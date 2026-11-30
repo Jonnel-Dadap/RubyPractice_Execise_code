@@ -10,4 +10,4 @@ array =["apple", "Banana", "Orange"]
 
 puts "hello, my first name is:, #{name}  and my last name is #{lastname} "
 puts student[:name]
-puts array[0]
+puts array[1]
