@@ -14,6 +14,6 @@ class Auth
       puts"\nLogin succesful! Welcome, #{user.username}."
     else
       puts"\nInvalid email or password."
-    end
+    end``
   end
 end
