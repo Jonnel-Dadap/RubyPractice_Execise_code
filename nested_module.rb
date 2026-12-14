@@ -33,13 +33,13 @@ module App
   end
 end
 
-# --- Pagsubok ng code ---
+
 puts "App: #{App::Config::APP_NAME} (#{App::Config::ENV_MODE})"
 puts "Endpoint: #{App::Api.endpoint('/users')}"
 puts "Timeout: #{App::Api::TIMEOUT_SECONDS}s"
 puts "Summary: #{App::Api.request_summary('orders')}"
 
-# --- Practice checks (puwede mong baguhin at i-run ulit) ---
+
 puts "\n--- Practice Checks ---"
 puts "Valid page size 15? #{(1..App::Config::MAX_ITEMS_PER_PAGE).cover?(15)}"
 puts "Valid page size 50? #{(1..App::Config::MAX_ITEMS_PER_PAGE).cover?(50)}"
