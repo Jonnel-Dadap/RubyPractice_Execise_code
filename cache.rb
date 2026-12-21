@@ -140,5 +140,6 @@ loop do
 
   else
     puts "Invalid option. Try again."
+    puts "example: 1 for Set Cache, 2 for Get Cache, etc."
   end
 end
