@@ -133,5 +133,6 @@ loop do
 
   else
     puts "Invalid option. Try again."
+    puts "Please enter a number between 1 and 5."
   end
 end
