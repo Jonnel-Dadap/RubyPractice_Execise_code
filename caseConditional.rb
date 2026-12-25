@@ -1,4 +1,4 @@
-grade = "A"
+grade = "b"
 
 case grade
 when "A"
