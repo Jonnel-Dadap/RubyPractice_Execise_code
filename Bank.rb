@@ -13,7 +13,7 @@ class BankAccount
 
   def deposit(amount)
     if amount <= 0
-      puts "Invalid deposit amount."
+      puts "Invalid deposit amount, must be a positive value."
       return
     end
 
