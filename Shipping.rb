@@ -14,11 +14,11 @@ module ShippingConfig
 
   def self.calculate_fee(zone, courier)
     unless SUPPORTED_COURIERS.include?(courier)
-      raise ArgumentError, "Hindi supported ang courier na '#{courier}'"
+      raise ArgumentError, "unsupported courier '#{courier}'"
     end
 
     rate = ZONE_RATES.fetch(zone) do
-      raise KeyError, "Walang shipping rate para sa zone na '#{zone}'"
+      raise KeyError, "No shipping rate available for zone '#{zone}'"
     end
 
     BASE_FEE + rate
