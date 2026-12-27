@@ -24,14 +24,14 @@ class Cache
 
     if item.nil?
       @misses += 1
-      puts "Cache Miss: #{key}"
+      puts "Cache Miss: #{key}, Try again"
       return nil
     end
 
     if Time.now >= item[:expires_at]
       @storage.delete(key)
       @misses += 1
-      puts "Cache Expired: #{key}"
+      puts "Cache Expired: #{key}, Try again"
       return nil
     end
 
